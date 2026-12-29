@@ -8,7 +8,7 @@ Here I test it on 127 court cases.
 
 1. Which personal details marked by a human does Presidio leave visible?
 2. Can one simple rule close the biggest gap?
-3. Is money missed because of the tool or because of settings?
+
 
 ## Method
 
